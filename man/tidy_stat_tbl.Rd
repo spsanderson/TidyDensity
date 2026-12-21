@@ -78,12 +78,12 @@ tidy_stat_tbl(tn, y, quantile, .use_data_table = TRUE, probs = p, na.rm = TRUE)
 
 }
 \seealso{
-Other Statistic: 
-\code{\link{ci_hi}()},
-\code{\link{ci_lo}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_range_statistic}()},
-\code{\link{tidy_skewness_vec}()}
+Other Statistic:
+\code{\link[=ci_hi]{ci_hi()}},
+\code{\link[=ci_lo]{ci_lo()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_range_statistic]{tidy_range_statistic()}},
+\code{\link[=tidy_skewness_vec]{tidy_skewness_vec()}}
 }
 \author{
 Steven P. Sanderson II, MPH

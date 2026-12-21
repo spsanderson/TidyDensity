@@ -180,13 +180,17 @@ export(util_zero_truncated_negative_binomial_stats_tbl)
 export(util_zero_truncated_poisson_aic)
 export(util_zero_truncated_poisson_param_estimate)
 export(util_zero_truncated_poisson_stats_tbl)
-importFrom(data.table,.SD)
-importFrom(data.table,as.data.table)
-importFrom(data.table,melt)
+importFrom(data.table,
+  .SD,
+  as.data.table,
+  melt
+)
 importFrom(magrittr,"%>%")
-importFrom(rlang,":=")
-importFrom(rlang,.data)
-importFrom(rlang,as_label)
-importFrom(rlang,as_name)
-importFrom(rlang,enquo)
-importFrom(rlang,enquos)
+importFrom(rlang,
+  ":=",
+  .data,
+  as_label,
+  as_name,
+  enquo,
+  enquos
+)

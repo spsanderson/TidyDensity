@@ -26,19 +26,19 @@ chmean(x)
 
 }
 \seealso{
-Other Vector Function: 
-\code{\link{bootstrap_p_vec}()},
-\code{\link{bootstrap_q_vec}()},
-\code{\link{cgmean}()},
-\code{\link{ckurtosis}()},
-\code{\link{cmean}()},
-\code{\link{cmedian}()},
-\code{\link{csd}()},
-\code{\link{cskewness}()},
-\code{\link{cvar}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_scale_zero_one_vec}()},
-\code{\link{tidy_skewness_vec}()}
+Other Vector Function:
+\code{\link[=bootstrap_p_vec]{bootstrap_p_vec()}},
+\code{\link[=bootstrap_q_vec]{bootstrap_q_vec()}},
+\code{\link[=cgmean]{cgmean()}},
+\code{\link[=ckurtosis]{ckurtosis()}},
+\code{\link[=cmean]{cmean()}},
+\code{\link[=cmedian]{cmedian()}},
+\code{\link[=csd]{csd()}},
+\code{\link[=cskewness]{cskewness()}},
+\code{\link[=cvar]{cvar()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_scale_zero_one_vec]{tidy_scale_zero_one_vec()}},
+\code{\link[=tidy_skewness_vec]{tidy_skewness_vec()}}
 }
 \author{
 Steven P. Sanderson II, MPH

@@ -29,26 +29,26 @@ tidy_skewness_vec(rnorm(100, 3, 2))
 \seealso{
 \url{https://en.wikipedia.org/wiki/Skewness}
 
-Other Statistic: 
-\code{\link{ci_hi}()},
-\code{\link{ci_lo}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_range_statistic}()},
-\code{\link{tidy_stat_tbl}()}
+Other Statistic:
+\code{\link[=ci_hi]{ci_hi()}},
+\code{\link[=ci_lo]{ci_lo()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_range_statistic]{tidy_range_statistic()}},
+\code{\link[=tidy_stat_tbl]{tidy_stat_tbl()}}
 
-Other Vector Function: 
-\code{\link{bootstrap_p_vec}()},
-\code{\link{bootstrap_q_vec}()},
-\code{\link{cgmean}()},
-\code{\link{chmean}()},
-\code{\link{ckurtosis}()},
-\code{\link{cmean}()},
-\code{\link{cmedian}()},
-\code{\link{csd}()},
-\code{\link{cskewness}()},
-\code{\link{cvar}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_scale_zero_one_vec}()}
+Other Vector Function:
+\code{\link[=bootstrap_p_vec]{bootstrap_p_vec()}},
+\code{\link[=bootstrap_q_vec]{bootstrap_q_vec()}},
+\code{\link[=cgmean]{cgmean()}},
+\code{\link[=chmean]{chmean()}},
+\code{\link[=ckurtosis]{ckurtosis()}},
+\code{\link[=cmean]{cmean()}},
+\code{\link[=cmedian]{cmedian()}},
+\code{\link[=csd]{csd()}},
+\code{\link[=cskewness]{cskewness()}},
+\code{\link[=cvar]{cvar()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_scale_zero_one_vec]{tidy_scale_zero_one_vec()}}
 }
 \author{
 Steven P. Sanderson II, MPH

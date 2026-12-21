@@ -52,8 +52,8 @@ tidy_multi_single_dist(
 
 }
 \seealso{
-Other Multiple Distribution: 
-\code{\link{tidy_combine_distributions}()}
+Other Multiple Distribution:
+\code{\link[=tidy_combine_distributions]{tidy_combine_distributions()}}
 }
 \author{
 Steven P. Sanderson II, MPH

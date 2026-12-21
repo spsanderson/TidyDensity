@@ -29,42 +29,42 @@ tidy_triangular() |>
 
 }
 \seealso{
-Other Triangular: 
-\code{\link{tidy_triangular}()},
-\code{\link{util_triangular_param_estimate}()}
+Other Triangular:
+\code{\link[=tidy_triangular]{tidy_triangular()}},
+\code{\link[=util_triangular_param_estimate]{util_triangular_param_estimate()}}
 
-Other Distribution Statistics: 
-\code{\link{util_bernoulli_stats_tbl}()},
-\code{\link{util_beta_stats_tbl}()},
-\code{\link{util_binomial_stats_tbl}()},
-\code{\link{util_burr_stats_tbl}()},
-\code{\link{util_cauchy_stats_tbl}()},
-\code{\link{util_chisquare_stats_tbl}()},
-\code{\link{util_exponential_stats_tbl}()},
-\code{\link{util_f_stats_tbl}()},
-\code{\link{util_gamma_stats_tbl}()},
-\code{\link{util_generalized_beta_stats_tbl}()},
-\code{\link{util_generalized_pareto_stats_tbl}()},
-\code{\link{util_geometric_stats_tbl}()},
-\code{\link{util_hypergeometric_stats_tbl}()},
-\code{\link{util_inverse_burr_stats_tbl}()},
-\code{\link{util_inverse_pareto_stats_tbl}()},
-\code{\link{util_inverse_weibull_stats_tbl}()},
-\code{\link{util_logistic_stats_tbl}()},
-\code{\link{util_lognormal_stats_tbl}()},
-\code{\link{util_negative_binomial_stats_tbl}()},
-\code{\link{util_normal_stats_tbl}()},
-\code{\link{util_paralogistic_stats_tbl}()},
-\code{\link{util_pareto1_stats_tbl}()},
-\code{\link{util_pareto_stats_tbl}()},
-\code{\link{util_poisson_stats_tbl}()},
-\code{\link{util_t_stats_tbl}()},
-\code{\link{util_uniform_stats_tbl}()},
-\code{\link{util_weibull_stats_tbl}()},
-\code{\link{util_zero_truncated_binomial_stats_tbl}()},
-\code{\link{util_zero_truncated_geometric_stats_tbl}()},
-\code{\link{util_zero_truncated_negative_binomial_stats_tbl}()},
-\code{\link{util_zero_truncated_poisson_stats_tbl}()}
+Other Distribution Statistics:
+\code{\link[=util_bernoulli_stats_tbl]{util_bernoulli_stats_tbl()}},
+\code{\link[=util_beta_stats_tbl]{util_beta_stats_tbl()}},
+\code{\link[=util_binomial_stats_tbl]{util_binomial_stats_tbl()}},
+\code{\link[=util_burr_stats_tbl]{util_burr_stats_tbl()}},
+\code{\link[=util_cauchy_stats_tbl]{util_cauchy_stats_tbl()}},
+\code{\link[=util_chisquare_stats_tbl]{util_chisquare_stats_tbl()}},
+\code{\link[=util_exponential_stats_tbl]{util_exponential_stats_tbl()}},
+\code{\link[=util_f_stats_tbl]{util_f_stats_tbl()}},
+\code{\link[=util_gamma_stats_tbl]{util_gamma_stats_tbl()}},
+\code{\link[=util_generalized_beta_stats_tbl]{util_generalized_beta_stats_tbl()}},
+\code{\link[=util_generalized_pareto_stats_tbl]{util_generalized_pareto_stats_tbl()}},
+\code{\link[=util_geometric_stats_tbl]{util_geometric_stats_tbl()}},
+\code{\link[=util_hypergeometric_stats_tbl]{util_hypergeometric_stats_tbl()}},
+\code{\link[=util_inverse_burr_stats_tbl]{util_inverse_burr_stats_tbl()}},
+\code{\link[=util_inverse_pareto_stats_tbl]{util_inverse_pareto_stats_tbl()}},
+\code{\link[=util_inverse_weibull_stats_tbl]{util_inverse_weibull_stats_tbl()}},
+\code{\link[=util_logistic_stats_tbl]{util_logistic_stats_tbl()}},
+\code{\link[=util_lognormal_stats_tbl]{util_lognormal_stats_tbl()}},
+\code{\link[=util_negative_binomial_stats_tbl]{util_negative_binomial_stats_tbl()}},
+\code{\link[=util_normal_stats_tbl]{util_normal_stats_tbl()}},
+\code{\link[=util_paralogistic_stats_tbl]{util_paralogistic_stats_tbl()}},
+\code{\link[=util_pareto1_stats_tbl]{util_pareto1_stats_tbl()}},
+\code{\link[=util_pareto_stats_tbl]{util_pareto_stats_tbl()}},
+\code{\link[=util_poisson_stats_tbl]{util_poisson_stats_tbl()}},
+\code{\link[=util_t_stats_tbl]{util_t_stats_tbl()}},
+\code{\link[=util_uniform_stats_tbl]{util_uniform_stats_tbl()}},
+\code{\link[=util_weibull_stats_tbl]{util_weibull_stats_tbl()}},
+\code{\link[=util_zero_truncated_binomial_stats_tbl]{util_zero_truncated_binomial_stats_tbl()}},
+\code{\link[=util_zero_truncated_geometric_stats_tbl]{util_zero_truncated_geometric_stats_tbl()}},
+\code{\link[=util_zero_truncated_negative_binomial_stats_tbl]{util_zero_truncated_negative_binomial_stats_tbl()}},
+\code{\link[=util_zero_truncated_poisson_stats_tbl]{util_zero_truncated_poisson_stats_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH

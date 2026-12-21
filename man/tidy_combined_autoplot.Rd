@@ -87,12 +87,12 @@ combined_tbl |>
 
 }
 \seealso{
-Other Autoplot: 
-\code{\link{bootstrap_stat_plot}()},
-\code{\link{tidy_autoplot}()},
-\code{\link{tidy_four_autoplot}()},
-\code{\link{tidy_multi_dist_autoplot}()},
-\code{\link{tidy_random_walk_autoplot}()}
+Other Autoplot:
+\code{\link[=bootstrap_stat_plot]{bootstrap_stat_plot()}},
+\code{\link[=tidy_autoplot]{tidy_autoplot()}},
+\code{\link[=tidy_four_autoplot]{tidy_four_autoplot()}},
+\code{\link[=tidy_multi_dist_autoplot]{tidy_multi_dist_autoplot()}},
+\code{\link[=tidy_random_walk_autoplot]{tidy_random_walk_autoplot()}}
 }
 \author{
 Steven P. Sanderson II, MPH

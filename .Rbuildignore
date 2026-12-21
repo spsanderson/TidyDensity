@@ -18,3 +18,5 @@ img
 ^Meta$
 ^CRAN-SUBMISSION$
 ^CONTRIBUTING\.md$
+^wiki$
+^WIKI_SUMMARY\.md$

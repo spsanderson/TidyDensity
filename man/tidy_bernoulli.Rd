@@ -51,19 +51,19 @@ tidy_bernoulli()
 \seealso{
 \url{https://en.wikipedia.org/wiki/Bernoulli_distribution}
 
-Other Discrete Distribution: 
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_geometric}()},
-\code{\link{tidy_hypergeometric}()},
-\code{\link{tidy_negative_binomial}()},
-\code{\link{tidy_poisson}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()},
-\code{\link{tidy_zero_truncated_poisson}()}
+Other Discrete Distribution:
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_geometric]{tidy_geometric()}},
+\code{\link[=tidy_hypergeometric]{tidy_hypergeometric()}},
+\code{\link[=tidy_negative_binomial]{tidy_negative_binomial()}},
+\code{\link[=tidy_poisson]{tidy_poisson()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}},
+\code{\link[=tidy_zero_truncated_poisson]{tidy_zero_truncated_poisson()}}
 
-Other Bernoulli: 
-\code{\link{util_bernoulli_param_estimate}()},
-\code{\link{util_bernoulli_stats_tbl}()}
+Other Bernoulli:
+\code{\link[=util_bernoulli_param_estimate]{util_bernoulli_param_estimate()}},
+\code{\link[=util_bernoulli_stats_tbl]{util_bernoulli_stats_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH

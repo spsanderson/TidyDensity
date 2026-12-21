@@ -26,12 +26,12 @@ ci_hi(x)
 
 }
 \seealso{
-Other Statistic: 
-\code{\link{ci_lo}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_range_statistic}()},
-\code{\link{tidy_skewness_vec}()},
-\code{\link{tidy_stat_tbl}()}
+Other Statistic:
+\code{\link[=ci_lo]{ci_lo()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_range_statistic]{tidy_range_statistic()}},
+\code{\link[=tidy_skewness_vec]{tidy_skewness_vec()}},
+\code{\link[=tidy_stat_tbl]{tidy_stat_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH
