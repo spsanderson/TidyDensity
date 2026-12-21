@@ -106,7 +106,7 @@ tidy_gamma <- function(.n = 50, .shape = 1, .scale = 0.3, .num_sims = 1,
   df[, p := stats::pgamma(y, shape = shp, scale = scle)]
 
   # Compute the q-values for the p-values and add a column for q
-  df[, p := stats::qgamma(p, shape = shp, scale = scle)]
+  df[, q := stats::qgamma(p, shape = shp, scale = scle)]
 
   if(.return_tibble){
     df <- dplyr::as_tibble(df)
