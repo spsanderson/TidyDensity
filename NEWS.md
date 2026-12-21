@@ -11,6 +11,7 @@ None
    medians in one pass. It returns a double vector, including `numeric(0)`
    for empty input.
 2. Fix #578 - `chmean()` now correctly computes the harmonic mean.
+3. Fix #584 - There was no `q` value output in `tidy_gamma()`
 
 # TidyDensity 1.5.2
 
