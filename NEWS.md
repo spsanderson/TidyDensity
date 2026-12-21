@@ -10,6 +10,7 @@ None
 1. Fix #577 - `cmedian()` now uses two heaps in Rcpp to compute cumulative
    medians in one pass. It returns a double vector, including `numeric(0)`
    for empty input.
+2. Fix #578 - `chmean()` now correctly computes the harmonic mean.
 
 # TidyDensity 1.5.2
 
