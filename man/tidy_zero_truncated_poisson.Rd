@@ -46,7 +46,7 @@ The columns that are output are:
 }
 \details{
 This function uses the underlying \code{actuar::rztpois()}, and its underlying
-\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[actuar:ZeroTruncatedPoisson]{actuar::rztpois()}}
+\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[actuar:rztpois]{actuar::rztpois()}}
 }
 \examples{
 tidy_zero_truncated_poisson()
@@ -55,27 +55,27 @@ tidy_zero_truncated_poisson()
 \seealso{
 \url{https://openacttexts.github.io/Loss-Data-Analytics/ChapSummaryDistributions.html}
 
-Other Poisson: 
-\code{\link{tidy_poisson}()},
-\code{\link{util_poisson_param_estimate}()},
-\code{\link{util_poisson_stats_tbl}()},
-\code{\link{util_zero_truncated_poisson_param_estimate}()},
-\code{\link{util_zero_truncated_poisson_stats_tbl}()}
+Other Poisson:
+\code{\link[=tidy_poisson]{tidy_poisson()}},
+\code{\link[=util_poisson_param_estimate]{util_poisson_param_estimate()}},
+\code{\link[=util_poisson_stats_tbl]{util_poisson_stats_tbl()}},
+\code{\link[=util_zero_truncated_poisson_param_estimate]{util_zero_truncated_poisson_param_estimate()}},
+\code{\link[=util_zero_truncated_poisson_stats_tbl]{util_zero_truncated_poisson_stats_tbl()}}
 
-Other Zero Truncated Distribution: 
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_geometric}()},
-\code{\link{util_zero_truncated_binomial_param_estimate}()}
+Other Zero Truncated Distribution:
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_geometric]{tidy_zero_truncated_geometric()}},
+\code{\link[=util_zero_truncated_binomial_param_estimate]{util_zero_truncated_binomial_param_estimate()}}
 
-Other Discrete Distribution: 
-\code{\link{tidy_bernoulli}()},
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_geometric}()},
-\code{\link{tidy_hypergeometric}()},
-\code{\link{tidy_negative_binomial}()},
-\code{\link{tidy_poisson}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()}
+Other Discrete Distribution:
+\code{\link[=tidy_bernoulli]{tidy_bernoulli()}},
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_geometric]{tidy_geometric()}},
+\code{\link[=tidy_hypergeometric]{tidy_hypergeometric()}},
+\code{\link[=tidy_negative_binomial]{tidy_negative_binomial()}},
+\code{\link[=tidy_poisson]{tidy_poisson()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}}
 }
 \author{
 Steven P. Sanderson II, MPH

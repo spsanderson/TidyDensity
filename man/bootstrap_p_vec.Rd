@@ -25,28 +25,28 @@ bootstrap_p_vec(x)
 
 }
 \seealso{
-Other Bootstrap: 
-\code{\link{bootstrap_density_augment}()},
-\code{\link{bootstrap_p_augment}()},
-\code{\link{bootstrap_q_augment}()},
-\code{\link{bootstrap_q_vec}()},
-\code{\link{bootstrap_stat_plot}()},
-\code{\link{bootstrap_unnest_tbl}()},
-\code{\link{tidy_bootstrap}()}
+Other Bootstrap:
+\code{\link[=bootstrap_density_augment]{bootstrap_density_augment()}},
+\code{\link[=bootstrap_p_augment]{bootstrap_p_augment()}},
+\code{\link[=bootstrap_q_augment]{bootstrap_q_augment()}},
+\code{\link[=bootstrap_q_vec]{bootstrap_q_vec()}},
+\code{\link[=bootstrap_stat_plot]{bootstrap_stat_plot()}},
+\code{\link[=bootstrap_unnest_tbl]{bootstrap_unnest_tbl()}},
+\code{\link[=tidy_bootstrap]{tidy_bootstrap()}}
 
-Other Vector Function: 
-\code{\link{bootstrap_q_vec}()},
-\code{\link{cgmean}()},
-\code{\link{chmean}()},
-\code{\link{ckurtosis}()},
-\code{\link{cmean}()},
-\code{\link{cmedian}()},
-\code{\link{csd}()},
-\code{\link{cskewness}()},
-\code{\link{cvar}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_scale_zero_one_vec}()},
-\code{\link{tidy_skewness_vec}()}
+Other Vector Function:
+\code{\link[=bootstrap_q_vec]{bootstrap_q_vec()}},
+\code{\link[=cgmean]{cgmean()}},
+\code{\link[=chmean]{chmean()}},
+\code{\link[=ckurtosis]{ckurtosis()}},
+\code{\link[=cmean]{cmean()}},
+\code{\link[=cmedian]{cmedian()}},
+\code{\link[=csd]{csd()}},
+\code{\link[=cskewness]{cskewness()}},
+\code{\link[=cvar]{cvar()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_scale_zero_one_vec]{tidy_scale_zero_one_vec()}},
+\code{\link[=tidy_skewness_vec]{tidy_skewness_vec()}}
 }
 \author{
 Steven P. Sanderson II, MPH

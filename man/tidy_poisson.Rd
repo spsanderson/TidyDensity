@@ -41,7 +41,7 @@ The columns that are output are:
 }
 \details{
 This function uses the underlying \code{stats::rpois()}, and its underlying
-\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:Poisson]{stats::rpois()}}
+\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:rpois]{stats::rpois()}}
 }
 \examples{
 tidy_poisson()
@@ -52,22 +52,22 @@ tidy_poisson()
 
 \url{https://en.wikipedia.org/wiki/Poisson_distribution}
 
-Other Poisson: 
-\code{\link{tidy_zero_truncated_poisson}()},
-\code{\link{util_poisson_param_estimate}()},
-\code{\link{util_poisson_stats_tbl}()},
-\code{\link{util_zero_truncated_poisson_param_estimate}()},
-\code{\link{util_zero_truncated_poisson_stats_tbl}()}
+Other Poisson:
+\code{\link[=tidy_zero_truncated_poisson]{tidy_zero_truncated_poisson()}},
+\code{\link[=util_poisson_param_estimate]{util_poisson_param_estimate()}},
+\code{\link[=util_poisson_stats_tbl]{util_poisson_stats_tbl()}},
+\code{\link[=util_zero_truncated_poisson_param_estimate]{util_zero_truncated_poisson_param_estimate()}},
+\code{\link[=util_zero_truncated_poisson_stats_tbl]{util_zero_truncated_poisson_stats_tbl()}}
 
-Other Discrete Distribution: 
-\code{\link{tidy_bernoulli}()},
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_geometric}()},
-\code{\link{tidy_hypergeometric}()},
-\code{\link{tidy_negative_binomial}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()},
-\code{\link{tidy_zero_truncated_poisson}()}
+Other Discrete Distribution:
+\code{\link[=tidy_bernoulli]{tidy_bernoulli()}},
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_geometric]{tidy_geometric()}},
+\code{\link[=tidy_hypergeometric]{tidy_hypergeometric()}},
+\code{\link[=tidy_negative_binomial]{tidy_negative_binomial()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}},
+\code{\link[=tidy_zero_truncated_poisson]{tidy_zero_truncated_poisson()}}
 }
 \author{
 Steven P. Sanderson II, MPH

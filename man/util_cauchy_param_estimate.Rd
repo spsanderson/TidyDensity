@@ -41,42 +41,42 @@ output$combined_data_tbl |>
 
 }
 \seealso{
-Other Parameter Estimation: 
-\code{\link{util_bernoulli_param_estimate}()},
-\code{\link{util_beta_param_estimate}()},
-\code{\link{util_binomial_param_estimate}()},
-\code{\link{util_burr_param_estimate}()},
-\code{\link{util_chisquare_param_estimate}()},
-\code{\link{util_exponential_param_estimate}()},
-\code{\link{util_f_param_estimate}()},
-\code{\link{util_gamma_param_estimate}()},
-\code{\link{util_generalized_beta_param_estimate}()},
-\code{\link{util_generalized_pareto_param_estimate}()},
-\code{\link{util_geometric_param_estimate}()},
-\code{\link{util_hypergeometric_param_estimate}()},
-\code{\link{util_inverse_burr_param_estimate}()},
-\code{\link{util_inverse_pareto_param_estimate}()},
-\code{\link{util_inverse_weibull_param_estimate}()},
-\code{\link{util_logistic_param_estimate}()},
-\code{\link{util_lognormal_param_estimate}()},
-\code{\link{util_negative_binomial_param_estimate}()},
-\code{\link{util_normal_param_estimate}()},
-\code{\link{util_paralogistic_param_estimate}()},
-\code{\link{util_pareto1_param_estimate}()},
-\code{\link{util_pareto_param_estimate}()},
-\code{\link{util_poisson_param_estimate}()},
-\code{\link{util_t_param_estimate}()},
-\code{\link{util_triangular_param_estimate}()},
-\code{\link{util_uniform_param_estimate}()},
-\code{\link{util_weibull_param_estimate}()},
-\code{\link{util_zero_truncated_binomial_param_estimate}()},
-\code{\link{util_zero_truncated_geometric_param_estimate}()},
-\code{\link{util_zero_truncated_negative_binomial_param_estimate}()},
-\code{\link{util_zero_truncated_poisson_param_estimate}()}
+Other Parameter Estimation:
+\code{\link[=util_bernoulli_param_estimate]{util_bernoulli_param_estimate()}},
+\code{\link[=util_beta_param_estimate]{util_beta_param_estimate()}},
+\code{\link[=util_binomial_param_estimate]{util_binomial_param_estimate()}},
+\code{\link[=util_burr_param_estimate]{util_burr_param_estimate()}},
+\code{\link[=util_chisquare_param_estimate]{util_chisquare_param_estimate()}},
+\code{\link[=util_exponential_param_estimate]{util_exponential_param_estimate()}},
+\code{\link[=util_f_param_estimate]{util_f_param_estimate()}},
+\code{\link[=util_gamma_param_estimate]{util_gamma_param_estimate()}},
+\code{\link[=util_generalized_beta_param_estimate]{util_generalized_beta_param_estimate()}},
+\code{\link[=util_generalized_pareto_param_estimate]{util_generalized_pareto_param_estimate()}},
+\code{\link[=util_geometric_param_estimate]{util_geometric_param_estimate()}},
+\code{\link[=util_hypergeometric_param_estimate]{util_hypergeometric_param_estimate()}},
+\code{\link[=util_inverse_burr_param_estimate]{util_inverse_burr_param_estimate()}},
+\code{\link[=util_inverse_pareto_param_estimate]{util_inverse_pareto_param_estimate()}},
+\code{\link[=util_inverse_weibull_param_estimate]{util_inverse_weibull_param_estimate()}},
+\code{\link[=util_logistic_param_estimate]{util_logistic_param_estimate()}},
+\code{\link[=util_lognormal_param_estimate]{util_lognormal_param_estimate()}},
+\code{\link[=util_negative_binomial_param_estimate]{util_negative_binomial_param_estimate()}},
+\code{\link[=util_normal_param_estimate]{util_normal_param_estimate()}},
+\code{\link[=util_paralogistic_param_estimate]{util_paralogistic_param_estimate()}},
+\code{\link[=util_pareto1_param_estimate]{util_pareto1_param_estimate()}},
+\code{\link[=util_pareto_param_estimate]{util_pareto_param_estimate()}},
+\code{\link[=util_poisson_param_estimate]{util_poisson_param_estimate()}},
+\code{\link[=util_t_param_estimate]{util_t_param_estimate()}},
+\code{\link[=util_triangular_param_estimate]{util_triangular_param_estimate()}},
+\code{\link[=util_uniform_param_estimate]{util_uniform_param_estimate()}},
+\code{\link[=util_weibull_param_estimate]{util_weibull_param_estimate()}},
+\code{\link[=util_zero_truncated_binomial_param_estimate]{util_zero_truncated_binomial_param_estimate()}},
+\code{\link[=util_zero_truncated_geometric_param_estimate]{util_zero_truncated_geometric_param_estimate()}},
+\code{\link[=util_zero_truncated_negative_binomial_param_estimate]{util_zero_truncated_negative_binomial_param_estimate()}},
+\code{\link[=util_zero_truncated_poisson_param_estimate]{util_zero_truncated_poisson_param_estimate()}}
 
-Other Cauchy: 
-\code{\link{tidy_cauchy}()},
-\code{\link{util_cauchy_stats_tbl}()}
+Other Cauchy:
+\code{\link[=tidy_cauchy]{tidy_cauchy()}},
+\code{\link[=util_cauchy_stats_tbl]{util_cauchy_stats_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH

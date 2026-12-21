@@ -52,7 +52,7 @@ The columns that are output are:
 }
 \details{
 This function uses the underlying \code{stats::rhyper()}, and its underlying
-\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:Hypergeometric]{stats::rhyper()}}
+\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:rhyper]{stats::rhyper()}}
 }
 \examples{
 tidy_hypergeometric()
@@ -61,19 +61,19 @@ tidy_hypergeometric()
 \seealso{
 \url{https://en.wikipedia.org/wiki/Hypergeometric_distribution}
 
-Other Discrete Distribution: 
-\code{\link{tidy_bernoulli}()},
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_geometric}()},
-\code{\link{tidy_negative_binomial}()},
-\code{\link{tidy_poisson}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()},
-\code{\link{tidy_zero_truncated_poisson}()}
+Other Discrete Distribution:
+\code{\link[=tidy_bernoulli]{tidy_bernoulli()}},
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_geometric]{tidy_geometric()}},
+\code{\link[=tidy_negative_binomial]{tidy_negative_binomial()}},
+\code{\link[=tidy_poisson]{tidy_poisson()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}},
+\code{\link[=tidy_zero_truncated_poisson]{tidy_zero_truncated_poisson()}}
 
-Other Hypergeometric: 
-\code{\link{util_hypergeometric_param_estimate}()},
-\code{\link{util_hypergeometric_stats_tbl}()}
+Other Hypergeometric:
+\code{\link[=util_hypergeometric_param_estimate]{util_hypergeometric_param_estimate()}},
+\code{\link[=util_hypergeometric_stats_tbl]{util_hypergeometric_stats_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH

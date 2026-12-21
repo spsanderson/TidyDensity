@@ -41,7 +41,7 @@ The columns that are output are:
 }
 \details{
 This function uses the underlying \code{stats::rgeom()}, and its underlying
-\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:Geometric]{stats::rgeom()}}
+\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:rgeom]{stats::rgeom()}}
 }
 \examples{
 tidy_geometric()
@@ -50,20 +50,20 @@ tidy_geometric()
 \seealso{
 \url{https://en.wikipedia.org/wiki/Geometric_distribution}
 
-Other Discrete Distribution: 
-\code{\link{tidy_bernoulli}()},
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_hypergeometric}()},
-\code{\link{tidy_negative_binomial}()},
-\code{\link{tidy_poisson}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()},
-\code{\link{tidy_zero_truncated_poisson}()}
+Other Discrete Distribution:
+\code{\link[=tidy_bernoulli]{tidy_bernoulli()}},
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_hypergeometric]{tidy_hypergeometric()}},
+\code{\link[=tidy_negative_binomial]{tidy_negative_binomial()}},
+\code{\link[=tidy_poisson]{tidy_poisson()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}},
+\code{\link[=tidy_zero_truncated_poisson]{tidy_zero_truncated_poisson()}}
 
-Other Geometric: 
-\code{\link{tidy_zero_truncated_geometric}()},
-\code{\link{util_geometric_param_estimate}()},
-\code{\link{util_geometric_stats_tbl}()}
+Other Geometric:
+\code{\link[=tidy_zero_truncated_geometric]{tidy_zero_truncated_geometric()}},
+\code{\link[=util_geometric_param_estimate]{util_geometric_param_estimate()}},
+\code{\link[=util_geometric_stats_tbl]{util_geometric_stats_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH

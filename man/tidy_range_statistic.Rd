@@ -25,12 +25,12 @@ tidy_range_statistic(seq(1:10))
 
 }
 \seealso{
-Other Statistic: 
-\code{\link{ci_hi}()},
-\code{\link{ci_lo}()},
-\code{\link{tidy_kurtosis_vec}()},
-\code{\link{tidy_skewness_vec}()},
-\code{\link{tidy_stat_tbl}()}
+Other Statistic:
+\code{\link[=ci_hi]{ci_hi()}},
+\code{\link[=ci_lo]{ci_lo()}},
+\code{\link[=tidy_kurtosis_vec]{tidy_kurtosis_vec()}},
+\code{\link[=tidy_skewness_vec]{tidy_skewness_vec()}},
+\code{\link[=tidy_stat_tbl]{tidy_stat_tbl()}}
 }
 \author{
 Steven P. Sandeson II, MPH

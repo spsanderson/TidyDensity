@@ -51,7 +51,7 @@ The columns that are output are:
 }
 \details{
 This function uses the underlying \code{stats::rnbinom()}, and its underlying
-\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:NegBinomial]{stats::rnbinom()}}
+\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[stats:rnbinom]{stats::rnbinom()}}
 }
 \examples{
 tidy_negative_binomial()
@@ -60,27 +60,27 @@ tidy_negative_binomial()
 \seealso{
 \url{https://openacttexts.github.io/Loss-Data-Analytics/ChapSummaryDistributions.html}
 
-Other Discrete Distribution: 
-\code{\link{tidy_bernoulli}()},
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_geometric}()},
-\code{\link{tidy_hypergeometric}()},
-\code{\link{tidy_poisson}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()},
-\code{\link{tidy_zero_truncated_poisson}()}
+Other Discrete Distribution:
+\code{\link[=tidy_bernoulli]{tidy_bernoulli()}},
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_geometric]{tidy_geometric()}},
+\code{\link[=tidy_hypergeometric]{tidy_hypergeometric()}},
+\code{\link[=tidy_poisson]{tidy_poisson()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}},
+\code{\link[=tidy_zero_truncated_poisson]{tidy_zero_truncated_poisson()}}
 
-Other Binomial: 
-\code{\link{tidy_binomial}()},
-\code{\link{tidy_zero_truncated_binomial}()},
-\code{\link{tidy_zero_truncated_negative_binomial}()},
-\code{\link{util_binomial_param_estimate}()},
-\code{\link{util_binomial_stats_tbl}()},
-\code{\link{util_negative_binomial_param_estimate}()},
-\code{\link{util_zero_truncated_binomial_param_estimate}()},
-\code{\link{util_zero_truncated_binomial_stats_tbl}()},
-\code{\link{util_zero_truncated_negative_binomial_param_estimate}()},
-\code{\link{util_zero_truncated_negative_binomial_stats_tbl}()}
+Other Binomial:
+\code{\link[=tidy_binomial]{tidy_binomial()}},
+\code{\link[=tidy_zero_truncated_binomial]{tidy_zero_truncated_binomial()}},
+\code{\link[=tidy_zero_truncated_negative_binomial]{tidy_zero_truncated_negative_binomial()}},
+\code{\link[=util_binomial_param_estimate]{util_binomial_param_estimate()}},
+\code{\link[=util_binomial_stats_tbl]{util_binomial_stats_tbl()}},
+\code{\link[=util_negative_binomial_param_estimate]{util_negative_binomial_param_estimate()}},
+\code{\link[=util_zero_truncated_binomial_param_estimate]{util_zero_truncated_binomial_param_estimate()}},
+\code{\link[=util_zero_truncated_binomial_stats_tbl]{util_zero_truncated_binomial_stats_tbl()}},
+\code{\link[=util_zero_truncated_negative_binomial_param_estimate]{util_zero_truncated_negative_binomial_param_estimate()}},
+\code{\link[=util_zero_truncated_negative_binomial_stats_tbl]{util_zero_truncated_negative_binomial_stats_tbl()}}
 }
 \author{
 Steven P. Sanderson II, MPH

@@ -55,12 +55,12 @@ tidy_normal(.sd = .1, .num_sims = 20) |>
 
 }
 \seealso{
-Other Autoplot: 
-\code{\link{bootstrap_stat_plot}()},
-\code{\link{tidy_autoplot}()},
-\code{\link{tidy_combined_autoplot}()},
-\code{\link{tidy_four_autoplot}()},
-\code{\link{tidy_multi_dist_autoplot}()}
+Other Autoplot:
+\code{\link[=bootstrap_stat_plot]{bootstrap_stat_plot()}},
+\code{\link[=tidy_autoplot]{tidy_autoplot()}},
+\code{\link[=tidy_combined_autoplot]{tidy_combined_autoplot()}},
+\code{\link[=tidy_four_autoplot]{tidy_four_autoplot()}},
+\code{\link[=tidy_multi_dist_autoplot]{tidy_multi_dist_autoplot()}}
 }
 \author{
 Steven P. Sanderson II, MPH

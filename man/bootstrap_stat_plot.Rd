@@ -72,21 +72,21 @@ tidy_bootstrap(x, .num_sims = 10) |>
 
 }
 \seealso{
-Other Bootstrap: 
-\code{\link{bootstrap_density_augment}()},
-\code{\link{bootstrap_p_augment}()},
-\code{\link{bootstrap_p_vec}()},
-\code{\link{bootstrap_q_augment}()},
-\code{\link{bootstrap_q_vec}()},
-\code{\link{bootstrap_unnest_tbl}()},
-\code{\link{tidy_bootstrap}()}
+Other Bootstrap:
+\code{\link[=bootstrap_density_augment]{bootstrap_density_augment()}},
+\code{\link[=bootstrap_p_augment]{bootstrap_p_augment()}},
+\code{\link[=bootstrap_p_vec]{bootstrap_p_vec()}},
+\code{\link[=bootstrap_q_augment]{bootstrap_q_augment()}},
+\code{\link[=bootstrap_q_vec]{bootstrap_q_vec()}},
+\code{\link[=bootstrap_unnest_tbl]{bootstrap_unnest_tbl()}},
+\code{\link[=tidy_bootstrap]{tidy_bootstrap()}}
 
-Other Autoplot: 
-\code{\link{tidy_autoplot}()},
-\code{\link{tidy_combined_autoplot}()},
-\code{\link{tidy_four_autoplot}()},
-\code{\link{tidy_multi_dist_autoplot}()},
-\code{\link{tidy_random_walk_autoplot}()}
+Other Autoplot:
+\code{\link[=tidy_autoplot]{tidy_autoplot()}},
+\code{\link[=tidy_combined_autoplot]{tidy_combined_autoplot()}},
+\code{\link[=tidy_four_autoplot]{tidy_four_autoplot()}},
+\code{\link[=tidy_multi_dist_autoplot]{tidy_multi_dist_autoplot()}},
+\code{\link[=tidy_random_walk_autoplot]{tidy_random_walk_autoplot()}}
 }
 \author{
 Steven P. Sanderson II, MPH

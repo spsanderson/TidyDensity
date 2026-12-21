@@ -15,7 +15,6 @@ Description:
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list (markdown = TRUE, roclets = c ("namespace", "rd", "srr::srr_stats_roclet"))
-RoxygenNote: 7.3.3
 URL: https://github.com/spsanderson/TidyDensity
 BugReports: https://github.com/spsanderson/TidyDensity/issues
 Language: en
@@ -44,3 +43,4 @@ Suggests:
     knitr,
     EnvStats
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.2

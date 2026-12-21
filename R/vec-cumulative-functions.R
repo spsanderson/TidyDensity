@@ -233,7 +233,7 @@ cgmean <- function(.x) {
 #'
 
 chmean <- function(.x) {
-  1 / (cumsum(1 / .x))
+  seq_along(.x) / (cumsum(1 / .x))
 }
 
 #' Cumulative Mean

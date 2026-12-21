@@ -52,7 +52,7 @@ The columns that are output are:
 }
 \details{
 This function uses the underlying \code{actuar::rinvgamma()}, and its underlying
-\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[actuar:InverseGamma]{actuar::rinvgamma()}}
+\code{p}, \code{d}, and \code{q} functions. For more information please see \code{\link[actuar:rinvgamma]{actuar::rinvgamma()}}
 }
 \examples{
 tidy_inverse_gamma()
@@ -61,44 +61,44 @@ tidy_inverse_gamma()
 \seealso{
 \url{https://openacttexts.github.io/Loss-Data-Analytics/ChapSummaryDistributions.html}
 
-Other Continuous Distribution: 
-\code{\link{tidy_beta}()},
-\code{\link{tidy_burr}()},
-\code{\link{tidy_cauchy}()},
-\code{\link{tidy_chisquare}()},
-\code{\link{tidy_exponential}()},
-\code{\link{tidy_f}()},
-\code{\link{tidy_gamma}()},
-\code{\link{tidy_generalized_beta}()},
-\code{\link{tidy_generalized_pareto}()},
-\code{\link{tidy_inverse_burr}()},
-\code{\link{tidy_inverse_exponential}()},
-\code{\link{tidy_inverse_normal}()},
-\code{\link{tidy_inverse_pareto}()},
-\code{\link{tidy_inverse_weibull}()},
-\code{\link{tidy_logistic}()},
-\code{\link{tidy_lognormal}()},
-\code{\link{tidy_normal}()},
-\code{\link{tidy_paralogistic}()},
-\code{\link{tidy_pareto}()},
-\code{\link{tidy_pareto1}()},
-\code{\link{tidy_t}()},
-\code{\link{tidy_triangular}()},
-\code{\link{tidy_uniform}()},
-\code{\link{tidy_weibull}()},
-\code{\link{tidy_zero_truncated_geometric}()}
+Other Continuous Distribution:
+\code{\link[=tidy_beta]{tidy_beta()}},
+\code{\link[=tidy_burr]{tidy_burr()}},
+\code{\link[=tidy_cauchy]{tidy_cauchy()}},
+\code{\link[=tidy_chisquare]{tidy_chisquare()}},
+\code{\link[=tidy_exponential]{tidy_exponential()}},
+\code{\link[=tidy_f]{tidy_f()}},
+\code{\link[=tidy_gamma]{tidy_gamma()}},
+\code{\link[=tidy_generalized_beta]{tidy_generalized_beta()}},
+\code{\link[=tidy_generalized_pareto]{tidy_generalized_pareto()}},
+\code{\link[=tidy_inverse_burr]{tidy_inverse_burr()}},
+\code{\link[=tidy_inverse_exponential]{tidy_inverse_exponential()}},
+\code{\link[=tidy_inverse_normal]{tidy_inverse_normal()}},
+\code{\link[=tidy_inverse_pareto]{tidy_inverse_pareto()}},
+\code{\link[=tidy_inverse_weibull]{tidy_inverse_weibull()}},
+\code{\link[=tidy_logistic]{tidy_logistic()}},
+\code{\link[=tidy_lognormal]{tidy_lognormal()}},
+\code{\link[=tidy_normal]{tidy_normal()}},
+\code{\link[=tidy_paralogistic]{tidy_paralogistic()}},
+\code{\link[=tidy_pareto]{tidy_pareto()}},
+\code{\link[=tidy_pareto1]{tidy_pareto1()}},
+\code{\link[=tidy_t]{tidy_t()}},
+\code{\link[=tidy_triangular]{tidy_triangular()}},
+\code{\link[=tidy_uniform]{tidy_uniform()}},
+\code{\link[=tidy_weibull]{tidy_weibull()}},
+\code{\link[=tidy_zero_truncated_geometric]{tidy_zero_truncated_geometric()}}
 
-Other Gamma: 
-\code{\link{tidy_gamma}()},
-\code{\link{util_gamma_param_estimate}()},
-\code{\link{util_gamma_stats_tbl}()}
+Other Gamma:
+\code{\link[=tidy_gamma]{tidy_gamma()}},
+\code{\link[=util_gamma_param_estimate]{util_gamma_param_estimate()}},
+\code{\link[=util_gamma_stats_tbl]{util_gamma_stats_tbl()}}
 
-Other Inverse Distribution: 
-\code{\link{tidy_inverse_burr}()},
-\code{\link{tidy_inverse_exponential}()},
-\code{\link{tidy_inverse_normal}()},
-\code{\link{tidy_inverse_pareto}()},
-\code{\link{tidy_inverse_weibull}()}
+Other Inverse Distribution:
+\code{\link[=tidy_inverse_burr]{tidy_inverse_burr()}},
+\code{\link[=tidy_inverse_exponential]{tidy_inverse_exponential()}},
+\code{\link[=tidy_inverse_normal]{tidy_inverse_normal()}},
+\code{\link[=tidy_inverse_pareto]{tidy_inverse_pareto()}},
+\code{\link[=tidy_inverse_weibull]{tidy_inverse_weibull()}}
 }
 \author{
 Steven P. Sanderson II, MPH
