@@ -7,3 +7,6 @@
 inst/doc
 *.tar.gz
 README.html
+src/*.o
+src/*.so
+src/*.dll

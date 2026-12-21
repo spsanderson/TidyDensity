@@ -7,21 +7,32 @@
 cmedian(.x)
 }
 \arguments{
-\item{.x}{A numeric vector}
+\item{.x}{A numeric or logical vector in the order to process.}
 }
 \value{
-A numeric vector
+A double vector of the same length as \code{.x}. Empty input returns
+\code{numeric(0)}.
 }
 \description{
-A function to return the cumulative median of a vector.
+Compute the median of the first \code{i} values of \code{.x} at each position \code{i}.
 }
 \details{
-A function to return the cumulative median of a vector.
+For an even number of values, the median is the mean of the two middle
+values. An \code{NA} or \code{NaN} in \code{.x} makes the result \code{NA} at that position
+and every position that follows.
+
+The Rcpp implementation keeps the lower and upper halves of the data in
+two heaps. It processes the vector in one pass using \verb{O(n log n)} time
+and \code{O(n)} space.
 }
 \examples{
-x <- mtcars$mpg
+cmedian(c(4, 1, 3, 2))
+cmedian(c(4, 1, NA, 2))
 
-cmedian(x)
+mtcars |>
+  dplyr::select(cyl, mpg) |>
+  dplyr::group_by(cyl) |>
+  dplyr::mutate(median_mpg = cmedian(mpg))
 
 }
 \seealso{

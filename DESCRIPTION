@@ -21,6 +21,7 @@ Language: en
 Depends:
     R (>= 4.1.0)
 Imports: 
+    Rcpp,
     magrittr,
     rlang (>= 0.4.11),
     dplyr,
@@ -38,10 +39,14 @@ Imports:
     tidyselect,
     data.table,
     stringr
+LinkingTo:
+    Rcpp
 Suggests: 
     rmarkdown,
     knitr,
     EnvStats,
+    testthat (>= 3.0.0),
     withr
 VignetteBuilder: knitr
 Config/roxygen2/version: 8.1.2
+Config/testthat/edition: 3
