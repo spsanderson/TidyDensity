@@ -180,6 +180,7 @@ export(util_zero_truncated_negative_binomial_stats_tbl)
 export(util_zero_truncated_poisson_aic)
 export(util_zero_truncated_poisson_param_estimate)
 export(util_zero_truncated_poisson_stats_tbl)
+importFrom(Rcpp,evalCpp)
 importFrom(data.table,
   .SD,
   as.data.table,
@@ -194,3 +195,4 @@ importFrom(rlang,
   enquo,
   enquos
 )
+useDynLib(TidyDensity, .registration = TRUE)

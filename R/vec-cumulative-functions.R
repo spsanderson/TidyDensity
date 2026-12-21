@@ -153,27 +153,45 @@ csd <- function(.x) {
 #'
 #' @author Steven P. Sanderson II, MPH
 #'
-#' @details
-#' A function to return the cumulative median of a vector.
-#'
 #' @description
-#' A function to return the cumulative median of a vector.
+#' Compute the median of the first `i` values of `.x` at each position `i`.
 #'
-#' @param .x A numeric vector
+#' @details
+#' For an even number of values, the median is the mean of the two middle
+#' values. An `NA` or `NaN` in `.x` makes the result `NA` at that position
+#' and every position that follows.
+#'
+#' The Rcpp implementation keeps the lower and upper halves of the data in
+#' two heaps. It processes the vector in one pass using `O(n log n)` time
+#' and `O(n)` space.
+#'
+#' @param .x A numeric or logical vector in the order to process.
+#'
+#' @return A double vector of the same length as `.x`. Empty input returns
+#'   `numeric(0)`.
 #'
 #' @examples
-#' x <- mtcars$mpg
+#' cmedian(c(4, 1, 3, 2))
+#' cmedian(c(4, 1, NA, 2))
 #'
-#' cmedian(x)
+#' mtcars |>
+#'   dplyr::select(cyl, mpg) |>
+#'   dplyr::group_by(cyl) |>
+#'   dplyr::mutate(median_mpg = cmedian(mpg))
 #'
-#' @return
-#' A numeric vector
-#'
-#' @export
-#'
+#' @name cmedian
+NULL
 
+#' @rdname cmedian
+#' @useDynLib TidyDensity, .registration = TRUE
+#' @importFrom Rcpp evalCpp
+#' @export
 cmedian <- function(.x) {
-  sapply(seq_along(.x), function(k, z) stats::median(z[1:k]), z = .x)
+  if (!is.numeric(.x) && !is.logical(.x)) {
+    rlang::abort("`.x` must be a numeric or logical vector.")
+  }
+
+  cmedian_cpp(.x)
 }
 
 #' Cumulative Geometric Mean
